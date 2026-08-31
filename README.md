@@ -1,3 +1,5 @@
+
+
 ﻿# DLSS 4 (UE 5.6) → UE 5.7 Experimental Port
 
 ## Overview
@@ -25,10 +27,10 @@
 
 ## How to Use (at a glance)
 1) Open the project with Unreal Engine 5.7.0.
-2) Ensure you have a compatible NVIDIA driver and RTX-capable hardware for DLSS features.
+2) Ensure you have a compatible NVIDIA driver and RTX-capable hardware for DLSS features on Windows 10 build 16299 or later.
 3) Enable the included plugins as needed (DLSS, NIS, Streamline, etc.). Remember they’re marked as experimental.
 
 ## Acknowledgements
 - NVIDIA for the original DLSS 4 plugin and sample project targeting UE 5.6.
 - Epic Games for Unreal Engine.
-- [Altercode Team](https://altercode.dev/?ref=github_dlss4_ue57), aka me 
+- [Altercode Team](https://altercode.dev/?ref=github_dlss4_ue57), aka me
